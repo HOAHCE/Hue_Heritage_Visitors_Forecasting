@@ -19,8 +19,8 @@ Data, code and results supporting the manuscript
 |---|---|---|---|
 | Quan Truong Tan | University of Economics - Hue University, 99 Ho Dac Di Street, Hue City, Vietnam | [0009-0001-0241-5512](https://orcid.org/0009-0001-0241-5512) | ttquan@hueuni.edu.vn |
 | Thi Ngoc Trang Tran | Institute of Software Engineering and Artificial Intelligence, Graz University of Technology, Graz, Austria | — | trang.tran@tugraz.at |
-| Hoa Tran Thai (corresponding author) | University of Economics - Hue University, 99 Ho Dac Di Street, Hue City, Vietnam | [0009-0006-2405-4697](https://orcid.org/0009-0006-2405-4697) | tranthaihoa@hueuni.edu.vn |
-
+| Hoa Tran Thai | University of Economics - Hue University, 99 Ho Dac Di Street, Hue City, Vietnam | [0009-0006-2405-4697](https://orcid.org/0009-0006-2405-4697) | tranthaihoa@hueuni.edu.vn |
+| Hieu T. Trung-Nguyen (corresponding author) | University of Economics - Hue University, 99 Ho Dac Di Street, Hue City, Vietnam | [0009-0005-4331-6026](https://orcid.org/0009-0005-4331-6026) | tnthieu@hueuni.edu.vn |
 ---
 
 ## Summary
@@ -271,4 +271,4 @@ the visitor-count records underlying this study.
 
 ## Contact
 
-Hoa Tran Thai — tranthaihoa@hueuni.edu.vn (corresponding author)
+Hieu T. Nguyen-Truong — tnthieu@hueuni.edu.vn (corresponding author)
