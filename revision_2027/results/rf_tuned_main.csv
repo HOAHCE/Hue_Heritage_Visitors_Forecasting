@@ -1,0 +1,10 @@
+block,s,h,params,val
+main,IC,1,"{'max_depth': None, 'min_samples_leaf': 10, 'max_features': 0.75}",0.2914414321648703
+main,MM,1,"{'max_depth': 14, 'min_samples_leaf': 5, 'max_features': 0.5}",0.36099441384398523
+main,KD,1,"{'max_depth': None, 'min_samples_leaf': 5, 'max_features': 1.0}",0.29888791588336616
+main,IC,7,"{'max_depth': None, 'min_samples_leaf': 5, 'max_features': 0.33}",0.34579932418205983
+main,MM,7,"{'max_depth': None, 'min_samples_leaf': 5, 'max_features': 1.0}",0.41609655017582664
+main,KD,7,"{'max_depth': 14, 'min_samples_leaf': 5, 'max_features': 0.5}",0.33533528893562103
+main,IC,30,"{'max_depth': None, 'min_samples_leaf': 5, 'max_features': 0.33}",0.3565407652460474
+main,MM,30,"{'max_depth': None, 'min_samples_leaf': 10, 'max_features': 0.75}",0.46172942891116997
+main,KD,30,"{'max_depth': 14, 'min_samples_leaf': 5, 'max_features': 0.33}",0.37356115289380865

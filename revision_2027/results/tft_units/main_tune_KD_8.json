@@ -1,0 +1,1 @@
+{"params": {"learning_rate": 0.002035068275367147, "hidden_size": 64, "attention_head_size": 4, "dropout": 0.24895243118156343, "hidden_continuous_size": 16}, "epoch": 8, "val_loss": 0.2981678545475006, "sec": 101.19566893577576}

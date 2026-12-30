@@ -1,0 +1,9 @@
+block,part,first_index,last_index,first_date,last_date
+main,train,0,974,2022-11-01,2025-07-02
+main,validation,975,1182,2025-07-03,2026-01-26
+main,test,1183,1392,2026-01-27,2026-08-24
+main,evaluation origins (181),1183,1363,2026-01-27,2026-07-26
+bt2,train,0,766,2022-11-01,2024-12-06
+bt2,validation,767,974,2024-12-07,2025-07-02
+bt2,test,975,1182,2025-07-03,2026-01-26
+bt2,evaluation origins (179),975,1153,2025-07-03,2025-12-28

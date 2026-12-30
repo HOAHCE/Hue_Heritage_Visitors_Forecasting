@@ -1,0 +1,3 @@
+model,fit_s,infer_total_s,per_origin_ms,forecast_calls
+"TFT local, 20 epochs",117.34834255099986,0.3496145480003179,1.9315720883995464,1
+"TFT global (three sites), 8 epochs",87.95182337300002,0.6121695329998147,3.3821521160210755,1

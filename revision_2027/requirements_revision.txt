@@ -1,0 +1,10 @@
+torch==2.12.1
+lightning==2.6.6
+pytorch-forecasting==1.8.0
+scikit-learn==1.10.0
+statsmodels==0.15.0
+arch==9.0.0
+pandas==3.0.5
+numpy==2.5.3
+holidays==0.111
+shap
